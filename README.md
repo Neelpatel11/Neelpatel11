@@ -8,7 +8,7 @@
 
  ***A little about ME!*** <br>
  
-- ✨ I'm currently a **Computer Engineering** student.<br>
+- ✨ I'm **Software developer**.<br>
 - 🔭 At present, I am expert in **Full Stack Web Development using MERN Stack**.<br>
 - 🌱 I'm interested in the the fields of **Development and Blockchain**.<br>
 - 👯 I'm looking to collaborate on **Projects**.<br>
